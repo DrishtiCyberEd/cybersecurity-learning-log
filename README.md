@@ -1,167 +1,175 @@
-# 🔐 Cybersecurity Learning Log
+<!-- Header Banner (Vice City Neon Sunset) -->
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4d8d,100:ff9e2c&height=200&section=header&text=Cybersecurity%20Learning%20Log&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Cybersecurity Learning Log Header"/>
+</p>
 
-Welcome to my cybersecurity learning journey!
+<h3 align="center">🌴 VICE CITY LAB ARCHIVES // Hands-On Hacking, SOC Triage & Digital Forensics 🌴</h3>
 
-This repository documents my hands-on cybersecurity learning journey, including TryHackMe rooms, practical labs, technical notes, tools explored, and skills developed across offensive security, defensive security, and ethical hacking.
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=ff4d8d&center=true&vCenter=true&width=680&lines=Documenting+Every+Room+Before+GTA+6+Drops;Red+Team+Recon+%E2%80%A2+Blue+Team+Defense+%E2%80%A2+Forensics;5+TryHackMe+Rooms+Cleared+(Zero+Skips);BCA+Cloud+%26+Security+Grind+In+Progress" alt="Typing SVG" />
+</p>
 
-As a BCA student specialising in Cloud and Security, I use this repository to track my progress, strengthen my technical foundations, and gain practical experience through authorised cybersecurity labs.
-
----
-
-## 🎯 Learning Goals
-
-- Understand cybersecurity fundamentals.
-- Develop Linux and command-line skills.
-- Explore networking and web security.
-- Learn offensive and defensive security concepts.
-- Practise ethical hacking in authorised lab environments.
-- Understand security monitoring, threat detection, and basic incident response.
-- Build practical cybersecurity projects.
+<!-- GTA 6 Mission HUD -->
+<p align="center">
+<img src="https://img.shields.io/badge/ROOMS_CLEARED-5_%2F_5_MISSIONS_PASSED-00f0ff?style=for-the-badge&logo=tryhackme&logoColor=120428&labelColor=120428" alt="Rooms Cleared" />
+<img src="https://img.shields.io/badge/ALIGNMENT-RED_TEAM_LEANING_%2F_BLUE_READY-ff4d8d?style=for-the-badge&logo=shield&logoColor=ffffff&labelColor=120428" alt="Alignment" />
+<img src="https://img.shields.io/badge/STATUS-ETHICAL_LABS_ONLY-ff9e2c?style=for-the-badge&logo=linux&logoColor=120428&labelColor=120428" alt="Ethical Labs Only" />
+</p>
 
 ---
 
-## 🧪 Hands-on Learning
+## 🌴 Welcome to the Lab Vault
 
-### TryHackMe
+Welcome to my hands-on cybersecurity field log!
 
-| Room | Focus Area | Status |
+This repository is where I keep receipts for everything I break, fix, and investigate—including **TryHackMe rooms, terminal walkthroughs, SIEM alert investigations, digital forensics cases, and tool write-ups** across offensive and defensive security.
+
+As a **BCA student specialising in Cloud & Security**, I use this log to turn theory into muscle memory through authorised, hands-on cyber labs.
+
+---
+
+## 🎯 Main Storyline // Learning Goals
+
+- Master core cybersecurity fundamentals without relying on pure memorization.
+- Speedrun Linux and command-line fluency.
+- Explore networking, web application vulnerabilities, and packet behavior.
+- Practise both **Red Team** (offensive) and **Blue Team** (defensive) mindsets in authorised labs.
+- Sharpen SIEM monitoring, threat hunting, and incident response instincts.
+- Ship practical cybersecurity scripts and automation projects.
+
+---
+
+## 🕹️ TryHackMe Mission Board
+
+| Mission / Room | Class & Focus Area | Status |
 | :--- | :--- | :--- |
-| [Offensive Security Intro](./TryHackMe/Offensive-Security-Intro) | Offensive Security Fundamentals | ✅ Completed |
-| [Defensive Security Intro](./TryHackMe/Defensive-Security-Intro) | Defensive Security Fundamentals | ✅ Completed |
-| [Careers in Cyber](./TryHackMe/Careers%20in%20Cyber) | Cybersecurity Career Paths & Roles | ✅ Completed |
-| [Inside a Computer System](./TryHackMe/Inside-a-Computer-System) | Hardware Architecture & Digital Forensics | ✅ Completed |
-| [Mystery Chest](./TryHackMe/Mystery-Chest) | Proximity Attacks, Phishing & Team Roles | ✅ Completed |
+| [Offensive Security Intro](./TryHackMe/Offensive-Security-Intro) | 🔴 Red Ops • Web Enumeration & Fundamentals | ✅ Mission Passed |
+| [Defensive Security Intro](./TryHackMe/Defensive-Security-Intro) | 🔵 Blue Ops • SOC Triage & Incident Containment | ✅ Mission Passed |
+| [Careers in Cyber](./TryHackMe/Careers%20in%20Cyber) | 🧭 Strategy • Security Roles & Red Team Profiling | ✅ Mission Passed |
+| [Inside a Computer System](./TryHackMe/Inside-a-Computer-System) | 🔍 Forensics • Hardware Architecture & Cold Boot | ✅ Mission Passed |
+| [Mystery Chest](./TryHackMe/Mystery-Chest) | 📡 Recon • Proximity Attacks & Phishing Analysis | ✅ Mission Passed |
 
 ---
+
+## 📂 Mission Debriefs & Field Receipts
 
 ### 1. Offensive Security Intro
+**Platform:** TryHackMe | **Cleared:** 26 November 2026 | **Status:** ✅ Mission Passed
 
-**Platform:** TryHackMe | **Completion Date:** 26 November 2026 | **Status:** ✅ Completed
+- **The Plot:** Stepped into an attacker's shoes to hunt down exposed endpoints on a simulated banking app (`FakeBank`).
+- **What Went Down:**
+  - Navigated the Linux terminal and ran directory brute-forcing with **DIRB**.
+  - Uncovered hidden web routes (`/bank-transfer`) and accessed an unguarded administrative interface inside the controlled lab.
+- **Takeaway:** If a sensitive endpoint isn't properly locked down, automated enumeration will find it in seconds.
 
-**Topics explored:**
-- Understanding offensive security and ethical hacking.
-- Thinking like an attacker to identify potential vulnerabilities.
-- Exploring a simulated web application (`FakeBank`).
-- Using Linux terminal commands.
-- Performing directory enumeration using DIRB.
-- Discovering hidden web pages and exposed resources (`/bank-transfer`).
-- Exploring a simulated administrative page in a controlled lab.
-
-**Practical Experience:**
-Completed hands-on exercises in a simulated environment to understand how attackers discover hidden web resources and explore potential entry points in web applications.
-
-🔗 [View TryHackMe Achievement](https://tryhackme.com)  
-📁 [Explore Offensive Security Intro](./TryHackMe/Offensive-Security-Intro)
+📁 [Open Mission Folder & Screenshots](./TryHackMe/Offensive-Security-Intro)
 
 ---
 
 ### 2. Defensive Security Intro
+**Platform:** TryHackMe | **Cleared:** 26 November 2026 | **Status:** ✅ Mission Passed
 
-**Platform:** TryHackMe | **Completion Date:** 26 November 2026 | **Status:** ✅ Completed
+- **The Plot:** Switched to the **SOC Analyst** chair to stop an active attack hitting `https://fakebank.thm/admin`.
+- **What Went Down:**
+  - Spotted suspicious traffic spikes on the SIEM dashboard and traced the culprit to IP `32.122.195.63`.
+  - Deployed three defensive countermeasures to shut the attack down:
+    1. Blocked the malicious source IP (`32.122.195.63`).
+    2. Enabled rate limiting to throttle automated brute-force requests.
+    3. Activated additional anti-probing protections.
+- **Takeaway:** Fast log triage + layered containment turns a noisy breach attempt into a non-event.
 
-**Topics explored:**
-- Understanding defensive security and the role of security defenders (SOC Analysts).
-- Identifying suspicious activity through a simulated security dashboard.
-- Investigating suspicious source IP addresses (`32.122.195.63`).
-- Analysing attacker behaviour and requested web pages (`https://fakebank.thm/admin`).
-- Understanding basic threat detection and investigation.
-- Applying defensive security measures to stop simulated attacks.
-
-**Practical Experience:**
-Worked through a simulated security investigation by analysing suspicious activity, identifying an attacker, investigating their actions, and deploying three defensive measures:
-- Blocking the suspicious IP address.
-- Applying rate limiting to slow repeated requests.
-- Enabling additional protection.
-
-Successfully deployed all three defensive measures and completed the lab.
-
-🔗 [View TryHackMe Achievement](https://tryhackme.com)  
-📁 [Explore Defensive Security Intro](./TryHackMe/Defensive-Security-Intro)
+📁 [Open Mission Folder & Screenshots](./TryHackMe/Defensive-Security-Intro)
 
 ---
 
 ### 3. Careers in Cyber
+**Platform:** TryHackMe | **Cleared:** 27 November 2026 | **Status:** ✅ Mission Passed
 
-**Platform:** TryHackMe | **Completion Date:** 27 November 2026 | **Status:** ✅ Completed
+- **The Plot:** Mapped out the real-world cybersecurity ecosystem across offensive (Red Team) and defensive (Blue Team) career tracks.
+- **What Went Down:**
+  - Broke down day-to-day workflows for Security Analysts, Incident Responders, Security Engineers, Penetration Testers, and Red Teamers.
+  - Completed the interactive career profiling assessment and unlocked the **Red Teamer** archetype.
 
-**Topics explored:**
-- Exploring core cybersecurity career tracks across Red Team (Offensive) and Blue Team (Defensive).
-- Understanding responsibilities for Security Analyst, Security Engineer, Incident Responder, Penetration Tester, and Red Teamer roles.
-- Mapping technical skills, certifications, and day-to-day workflows to different security domains.
-
-**Practical Experience:**
-Completed an interactive career assessment quiz matching analytical thinking, offensive curiosity, and problem-solving preferences to real-world cybersecurity roles, resulting in a **Red Teamer** profile alignment.
-
-📁 [Explore Careers in Cyber](./TryHackMe/Careers%20in%20Cyber)
+📁 [Open Mission Folder & Screenshots](./TryHackMe/Careers%20in%20Cyber)
 
 ---
 
 ### 4. Inside a Computer System
+**Platform:** TryHackMe | **Cleared:** 28 November 2026 | **Status:** ✅ Mission Passed
 
-**Platform:** TryHackMe | **Completion Date:** 28 November 2026 | **Status:** ✅ Completed
+- **The Plot:** Tackled **Case CB-0047 (Cold Boot)**—a digital forensics hardware recovery operation.
+- **What Went Down:**
+  - Audited core hardware components (CPU, RAM, Motherboard, Storage, PSU, GPU, and Cooling) and filtered out decoy parts planted to stall the investigation.
+  - Rebuilt a working 7-component forensic workstation, restored boot sequence functionality, and extracted the target flag: `THM{c01d_b00t_c0mpl3t3}`.
 
-**Topics explored:**
-- Understanding core computer hardware components (CPU, RAM, Motherboard, Storage, PSU, GPU, and Cooling).
-- Exploring how hardware architecture relates to system troubleshooting and digital forensics.
-- Identifying valid workstation hardware versus decoy components during incident evidence recovery.
-
-**Practical Experience:**
-Completed the **Cold Boot (Case CB-0047)** digital forensics hardware lab by filtering out decoy hardware, properly assembling a 7-piece workstation, restoring system boot functionality, and recovering the target forensic flag (`THM{c01d_b00t_c0mpl3t3}`).
-
-📁 [Explore Inside a Computer System](./TryHackMe/Inside-a-Computer-System)
+📁 [Open Mission Folder & Walkthrough Videos](./TryHackMe/Inside-a-Computer-System)
 
 ---
 
-### 5. Mystery Chest
+### 5. Mystery Chest (Within Range)
+**Platform:** TryHackMe | **Cleared:** 28 November 2026 | **Status:** ✅ Mission Passed
 
-**Platform:** TryHackMe | **Completion Date:** 28 November 2026 | **Status:** ✅ Completed
+- **The Plot:** Operated in the **Within Range** simulation covering passive wireless telemetry interception and social engineering defense.
+- **What Went Down:**
+  - Intercepted **5/5** nearby device telemetry broadcasts to understand passive proximity exposure.
+  - Dissected a spoofed security alert email (`no-reply@account-alerts.co`), catching all **3/3** phishing red flags before taking the **Red Team** path.
 
-**Topics explored:**
-- Understanding passive proximity attacks and wireless/Bluetooth device telemetry exposure.
-- Identifying social engineering and phishing indicators in suspicious communications.
-- Comparing offensive (Red Team) and defensive (Blue Team) approaches to real-world attack scenarios.
-
-**Practical Experience:**
-Worked through the **Within Range** simulation by intercepting 5/5 nearby device telemetry signals, analysing a spoofed alert email (`no-reply@account-alerts.co`) to spot all 3/3 phishing red flags, and selecting the **Red Team** offensive track.
-
-📁 [Explore Mystery Chest](./TryHackMe/Mystery-Chest)
+📁 [Open Mission Folder & Screenshots](./TryHackMe/Mystery-Chest)
 
 ---
 
-## 🛠️ Tools & Technologies
+<details>
+<summary>⚡ <b>Quick-Scan Loot Table: Flags, IPs & Endpoints Recovered</b> (Click to Expand)</summary>
+<br/>
 
-| Tool / Technology | Learning Focus |
+| Room | Target / Artifact | Technical Takeaway |
+| :--- | :--- | :--- |
+| **Offensive Security Intro** | `/bank-transfer` & Admin Panel | Directory enumeration (`DIRB`) exposes unlinked routes |
+| **Defensive Security Intro** | Attacker IP `32.122.195.63` | SIEM correlation + IP block & rate-limiting stops `/admin` probes |
+| **Inside a Computer System** | `THM{c01d_b00t_c0mpl3t3}` | Hardware verification & POST/boot troubleshooting in forensics |
+| **Mystery Chest** | `no-reply@account-alerts.co` | Domain spoofing detection & wireless telemetry awareness |
+
+</details>
+
+---
+
+## 🛠️ Weapon Wheel // Tools & Technologies
+
+| Tool / Tech | Role in My Grind |
 | :--- | :--- |
-| Linux | Operating system fundamentals and command-line operations |
-| Terminal / Command Line | Executing commands and navigating Linux environments |
-| DIRB | Web directory enumeration |
-| TryHackMe | Hands-on cybersecurity labs |
-| Security Dashboards / SIEM Concepts | Threat monitoring, IP investigation, and mitigation |
-| Digital Forensics & Hardware Analysis | System assembly, hardware verification, and evidence recovery |
-| Python | Programming fundamentals (currently learning) |
+| **Linux & Bash CLI** | Daily driver for navigation, permissions, and terminal ops |
+| **DIRB** | Web directory & hidden resource enumeration |
+| **SIEM / Security Dashboards** | Threat monitoring, IP investigation, and alert mitigation |
+| **Digital Forensics & Hardware** | Component verification, system assembly, and evidence recovery |
+| **TryHackMe** | Authorised offensive & defensive cyber lab range |
+| **Python** | Scripting & security automation (currently leveling up) |
 
 ---
 
-## 📈 My Progress
+## 📈 XP & Progression
 
-I am continuously expanding this repository as I complete more cybersecurity labs, explore new tools, and strengthen my practical skills.
-
-My learning journey currently includes:
+Right now, my grind covers:
 - Offensive security fundamentals and web directory enumeration.
-- Defensive security fundamentals, threat investigation, and mitigation.
-- Cybersecurity career paths across Red and Blue teams.
-- Computer hardware architecture and digital forensics recovery.
-- Phishing analysis and passive proximity attack concepts.
-- Linux command-line exploration.
+- Defensive security fundamentals, SIEM triage, and active mitigation.
+- Cybersecurity career architecture across Red and Blue teams.
+- Computer hardware internals and cold-boot forensics recovery.
+- Phishing header analysis and passive proximity attack concepts.
 
-More rooms, practical exercises, technical notes, and projects will be added as I progress.
+More TryHackMe paths, write-ups, scripts, and mini-projects dropping soon.
 
 ---
 
-## ⚖️ Ethical Learning
+## ⚖️ Rules of Engagement (Ethical Learning)
 
-All practical activities documented in this repository are performed within authorised learning environments and controlled labs.
+Every single technique, scan, and investigation documented in this repository was executed strictly inside **authorised learning environments and isolated labs**.
 
-I believe cybersecurity knowledge should be used responsibly, ethically, and with respect for privacy and digital safety.
+Cybersecurity skills exist to protect systems, respect privacy, and keep digital spaces safe.
 
-*Learning. Practising. Building. Improving.* 🚀
+<p align="center">
+  <b>🌴 Learning. Practising. Building. Improving. 🚀</b>
+</p>
+
+<!-- Footer Banner -->
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff9e2c,100:ff4d8d&height=120&section=footer" alt="footer"/>
+</p>
